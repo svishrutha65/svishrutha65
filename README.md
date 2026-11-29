@@ -1,5 +1,5 @@
 # 👩‍💻WHO AM I?
-🌱 As the proverb says, “Fall seven times, stand up eight.” I believe in learning through curiosity, experimentation, and building projects using new technologies. 💡 I enjoy exploring ideas, thinking about how things can be improved, and turning imagination into practical solutions. Currently, I’m exploring Machine Learning 🤖, AI automation with n8n ⚙️, and Cloud Computing with AWS ☁️, while gaining hands-on experience with Power BI 📊. Always eager to learn, build, and grow through new challenges 🚀
+🌱 As the proverb says, “Fall seven times, stand up eight.” I believe in learning through curiosity, experimentation, and building projects using new technologies.  I enjoy exploring ideas, thinking about how things can be improved, and turning imagination into practical solutions. Currently, I’m exploring Machine Learning , AI automation with n8n , and Cloud Computing with AWS , while gaining hands-on experience with Power BI . Always eager to learn, build, and grow through new challenges 
 
 
 ## 🌐 Socials:
